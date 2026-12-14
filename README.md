@@ -37,7 +37,7 @@ Three sizes, one foundation: fine-tuned from Qwen3.5 for reasoning, vision, tool
 | Hinglish in Roman script, plus English | ✓ | ✓ | ✓ |
 | Context window | 256k | 256k | 256k |
 
-Trained in August 2026 by ZorQelis AI, New Delhi. Weights are released under Apache 2.0, the licence of the Qwen3.5 base.
+Trained in August 2026 by ZorQelis AI, India. Weights are released under Apache 2.0, the licence of the Qwen3.5 base.
 
 ## Quickstart
 
@@ -181,7 +181,7 @@ The most expensive failures were silent ones: runs that completed while doing th
 
 ## About ZorQelis AI
 
-ZorQelis AI is an AI research company in New Delhi, India, founded by Ved Saini. SoreQen is its model and product line.
+ZorQelis AI is an AI research company in India, founded by Ved Saini. SoreQen is its model and product line.
 
 [Website](https://zorqelisai.com) · [Blog](https://zorqelisai.com/blog) · [Hugging Face](https://huggingface.co/zorqelis-ai) · [X](https://x.com/ZorQelisAI) · [LinkedIn](https://www.linkedin.com/company/zorqelis-ai) · [Instagram](https://www.instagram.com/zorqelisai)
 
